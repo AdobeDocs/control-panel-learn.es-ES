@@ -9,18 +9,24 @@ team: PM
 role: Admin
 level: Experienced
 exl-id: 92d32589-7763-4895-8117-abfd47d808e3
-TQID: https://experienceleague.adobe.com/EDjVds-2tuOo0ZwbJOBzM7marwmcIeIYuqGnMFjisv0
+TQID: 'https://experienceleague.adobe.com/EDjVds-2tuOo0ZwbJOBzM7marwmcIeIYuqGnMFjisv0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
+    internal-label: Campaign
+feature_v2:
+  - id: ae9127b0-c11d-467b-903d-a84cef43f6ed
+    internal-label: Control Panel
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 9b8483fbaa7dce7f908c79e929d3b9628fd8fa44
-workflow-type: ht
-source-wordcount: 353
-ht-degree: 100%
-
+    internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+source-git-commit: e4a8e51ee4016895090eb90d528d0a2707fd0225
+workflow-type: tm+mt
+source-wordcount: '355'
+ht-degree: 92%
 ---
-
 # Solución de problemas del [!UICONTROL Panel de control]
 
 ## Inicio de sesión y página de inicio
@@ -48,13 +54,13 @@ El administrador debe añadir al usuario al Perfil de productos _Campaign-xxx-Ad
 
 ### Vídeos útiles
 
->[!VIDEO](https://video.tv.adobe.com/v/34929?captions=spa&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/27183?learn=on){transcript=true}
 
-*ID de organización IMS (00:26 min)*
+*Comprobar ID de organización de IMS (00:26 min)*
 
->[!VIDEO](https://video.tv.adobe.com/v/34797?captions=spa&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/27147?learn=on){transcript=true}
 
-*Cómo añadir un administrador a los administradores de perfil de productos para poder usar el [!UICONTROL Panel de control] (01:03 min)*
+*Cómo agregar un administrador a los administradores de perfil de productos para poder usar [!UICONTROL Panel de control] (1:03 min)*
 
 ### Documentación útil
 
